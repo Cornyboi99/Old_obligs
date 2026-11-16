@@ -34,7 +34,7 @@ def _connect_to_mongo():
     Connects to MongoDB and returns the database object.
     """
     client = MongoClient(
-        "mongodb+srv://cornyboi:Porsgrunn1999@cluster0.cican.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0")
+        "Passord Hemmelig")
     db = client["denmark_data"]
     return db
 
